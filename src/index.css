@@ -1,0 +1,25 @@
+
+.boost-section {
+  background-color: hsl(257, 27%, 26%); 
+  background-image: url('/bg-boost-desktop.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 0.5rem;
+  padding: 1.5rem; 
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  margin-top: -4rem;
+}
+
+.shortener-section {
+  background-color: hsl(258, 27%, 26%);
+  margin-top: -4rem;
+}
+
+
+
+
+@import "tailwindcss";
